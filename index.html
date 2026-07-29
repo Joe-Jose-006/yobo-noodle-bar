@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yobo Noodle Bar — Order Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">湯</span>
+        <span class="brand-name">Yobo Noodle Bar</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#hours">Hours</a>
+      </nav>
+      <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+        <span class="cart-icon">🍜</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="steam" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow">Open nightly &middot; 6PM till the broth runs out</p>
+        <h1>Noodles worth<br>staying up for.</h1>
+        <p class="hero-sub">Slow-simmered broth, hand-pulled noodles, no rush. Order ahead and we'll have your bowl ready when you walk in.</p>
+        <a href="#menu" class="btn btn-primary">See tonight's menu</a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-head">
+        <span class="section-eyebrow">01 — Tonight's Menu</span>
+        <h2>Pick your bowl</h2>
+      </div>
+
+      <div class="menu-category">
+        <h3>Ramen</h3>
+        <div class="menu-grid" id="menu-ramen"></div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Sides</h3>
+        <div class="menu-grid" id="menu-sides"></div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Drinks</h3>
+        <div class="menu-grid" id="menu-drinks"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <span class="section-eyebrow">02 — Our Story</span>
+        <h2>A stall, a stove, and a nine-hour broth.</h2>
+        <p>Yobo started as a single cart parked outside the night market. The broth still simmers for nine hours before we open, and we still only make enough for one night at a time — when it's gone, it's gone. Order early if you want the good stuff.</p>
+      </div>
+    </section>
+
+    <section class="hours" id="hours">
+      <div class="hours-inner">
+        <span class="section-eyebrow">03 — Find Us</span>
+        <div class="hours-grid">
+          <div>
+            <h4>Hours</h4>
+            <p>Tue – Sun, 6:00 PM – 1:00 AM<br>Closed Mondays</p>
+          </div>
+          <div>
+            <h4>Location</h4>
+            <p>14 Lantern Alley<br>Riverside Night Market</p>
+          </div>
+          <div>
+            <h4>Pickup Orders</h4>
+            <p>Ready in 15–20 minutes<br>Show your order number at the window</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Yobo Noodle Bar. Made with broth and patience.</p>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty" id="cartEmpty">Your bowl is empty. Add something from the menu.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn" disabled>Place Order</button>
+    </div>
+  </aside>
+
+  <!-- Order Ticket Modal -->
+  <div class="ticket-overlay" id="ticketOverlay">
+    <div class="ticket" id="ticket">
+      <div class="ticket-perf" aria-hidden="true"></div>
+      <p class="ticket-label">YOBO NOODLE BAR</p>
+      <p class="ticket-sub">Order Confirmed</p>
+      <div class="ticket-number" id="ticketNumber">#000</div>
+      <div class="ticket-items" id="ticketItems"></div>
+      <div class="ticket-total-row">
+        <span>Total</span>
+        <span id="ticketTotal">$0.00</span>
+      </div>
+      <p class="ticket-note">Ready in 15–20 minutes.<br>Show this number at the window.</p>
+      <button class="btn btn-secondary btn-full" id="ticketClose">Done</button>
+      <div class="ticket-perf" aria-hidden="true"></div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
